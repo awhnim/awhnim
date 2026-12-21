@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I'm minhwa</h1>
-<h3 align="center">FPGA developer</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=minhwa&fontSize=60&fontAlignY=35&desc=FPGA%20Developer&descSize=22&descAlignY=55&animation=fadeIn" alt="minhwa | FPGA Developer" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=awhnim&label=Profile%20views&color=0e75b6&style=flat" alt="awhnim" /> </p>
 
