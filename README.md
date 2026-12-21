@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BEE3F8,100:7FB8E6&fontColor=ffffff&height=200&section=header&text=minhwa&fontSize=60&fontAlignY=35&desc=FPGA%20Developer&descSize=22&descAlignY=55&animation=fadeIn" alt="minhwa | FPGA Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BEE3F8,100:7FB8E6&fontColor=ffffff&height=200&section=header&text=FPGA%20Developer&fontSize=50&fontAlignY=40&animation=fadeIn" alt="FPGA Developer" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=awhnim&label=Profile%20views&color=0e75b6&style=flat" alt="awhnim" /> </p>
 
