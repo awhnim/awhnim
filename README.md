@@ -12,8 +12,14 @@
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=awhnim&show_icons=true&locale=en&layout=compact" alt="awhnim" /></p>
+<h3 align="left">Contributions:</h3>
+<p align="center"><img width="100%" src="https://ghchart.rshah.org/0e75b6/awhnim" alt="awhnim contribution chart" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=awhnim&show_icons=true&locale=en" alt="awhnim" /></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/awhnim/awhnim/output/github-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/awhnim/awhnim/output/github-snake.svg" alt="contribution snake" />
+</picture>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=awhnim&" alt="awhnim" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=awhnim&" alt="awhnim streak" /></p>
